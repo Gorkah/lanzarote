@@ -64,20 +64,6 @@
                 maxZoom: 18,
             }).addTo(map);
 
-            // Icono personalizado para la casa
-            var houseIcon = L.icon({
-                iconUrl: 'https://cdn-icons-png.flaticon.com/512/69/69524.png', // Icono de ejemplo (puedes reemplazarlo)
-                iconSize: [32, 32],
-                iconAnchor: [16, 32],
-                popupAnchor: [0, -32],
-            });
-
-            // Añadir el marcador de la casa
-            var casaMarker = L.marker([28.96763988628905, -13.55922613023181], { icon: houseIcon })
-                .addTo(map)
-                .bindPopup("<b>Tu Casa</b>")
-                .openPopup();
-
             // Puntos de interés
             var puntosDeInteres = [
                 { nombre: "Timanfaya", coordenadas: [29.0316, -13.7244] },
